@@ -161,3 +161,39 @@ before asking for approval to change the working environment.
 
 Only the research log changed during this assessment. No packages were
 installed and the installed environment still matched the original lock.
+
+## 2026-12-24 — Consolidated Phase 1 critical audit
+
+Consolidated the retrospective audit and independent second-pass review into
+[Phase 1 critical audit](docs/PHASE_1_CRITICAL_AUDIT.md). The document records
+the prior repository main revision `e753f17bbc90b1ed80d681b063d5a1ff1ae6627e`
+and historical integration revision `e408d83`, source-study and repository
+references, and the numerical checks previously performed with Python 3.14.4.
+It compares the two reviews and records donor and clone structure, shared
+controls, GSE283507 feature coverage and export differences, signed gene-level
+comparisons, GO contributor intersections, and requirements for the new study.
+
+Verification for this documentation step covered table structure, local
+source links, and the working-tree diff. The original scientific analyses
+were not rerun. Work remains to resolve the provenance of the restricted
+GSE283507 export, cross-accession donor overlap, historical GO inputs and
+module mappings, and independent validation of the exploratory signals.
+Only ALS-CADD documentation changed. Phase 2 has not begun.
+
+## 2026-12-24 — Phase 1 commit preparation
+
+Reviewed the changes against initial commit `6a98586` using Git 2.53.0.
+Generalized exact biopsy ages and sex counts from a published small cohort
+while retaining the evidence needed to explain donor and clone dependence.
+The documentation retains public accession and sample references. Historical
+source links point to a separate checkout, where all 31 distinct relative
+file targets resolved during this review.
+
+Inspected the initial tree and the proposed documentation for credential
+patterns, direct identifiers, and unexpected files. The proposed tree
+contains documentation, code, and environment specifications. No raw
+datasets, installed Conda environments, package caches, or editor settings
+are included. The largest tracked file is the 52,959-byte Conda lockfile.
+This was a repository content review. Scientific analyses were not rerun.
+The workspace Git metadata was read-only during the review, so the local
+commit was prepared in an isolated Git repository for handoff.
